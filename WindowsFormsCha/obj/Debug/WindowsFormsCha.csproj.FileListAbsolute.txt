@@ -1,0 +1,11 @@
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\WindowsFormsCha\bin\Debug\WindowsFormsCha.exe.config
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\WindowsFormsCha\bin\Debug\WindowsFormsCha.exe
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\WindowsFormsCha\bin\Debug\WindowsFormsCha.pdb
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\WindowsFormsCha\obj\Debug\WindowsFormsCha.csproj.AssemblyReference.cache
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\WindowsFormsCha\obj\Debug\WindowsFormsCha.csproj.SuggestedBindingRedirects.cache
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\WindowsFormsCha\obj\Debug\WindowsFormsCha.Form1.resources
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\WindowsFormsCha\obj\Debug\WindowsFormsCha.Properties.Resources.resources
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\WindowsFormsCha\obj\Debug\WindowsFormsCha.csproj.GenerateResource.cache
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\WindowsFormsCha\obj\Debug\WindowsFormsCha.csproj.CoreCompileInputs.cache
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\WindowsFormsCha\obj\Debug\WindowsFormsCha.exe
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\WindowsFormsCha\obj\Debug\WindowsFormsCha.pdb

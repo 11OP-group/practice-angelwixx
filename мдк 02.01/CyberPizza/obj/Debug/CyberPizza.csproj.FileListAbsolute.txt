@@ -1,0 +1,11 @@
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\CyberPizza\bin\Debug\CyberPizza.exe.config
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\CyberPizza\bin\Debug\CyberPizza.exe
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\CyberPizza\bin\Debug\CyberPizza.pdb
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\CyberPizza\obj\Debug\CyberPizza.csproj.AssemblyReference.cache
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\CyberPizza\obj\Debug\CyberPizza.csproj.SuggestedBindingRedirects.cache
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\CyberPizza\obj\Debug\CyberPizza.Form1.resources
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\CyberPizza\obj\Debug\CyberPizza.Properties.Resources.resources
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\CyberPizza\obj\Debug\CyberPizza.csproj.GenerateResource.cache
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\CyberPizza\obj\Debug\CyberPizza.csproj.CoreCompileInputs.cache
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\CyberPizza\obj\Debug\CyberPizza.exe
+C:\Users\stud.R213-08\Documents\11ОП\Никоноров Роман 11оп\CyberPizza\obj\Debug\CyberPizza.pdb
